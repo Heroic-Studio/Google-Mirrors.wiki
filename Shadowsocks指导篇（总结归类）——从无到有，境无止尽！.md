@@ -16,7 +16,7 @@ ShadowsocksR 服务端安装+客户端使用 新手小白视频教程
 『视频』ShadowsocksR 服务端一键脚本安装 新手小白视频教程 
 IOS系统推荐几款支持Shadowsocks的代理软件 
 
-二、寻找Shadowsocks账号/搭建Shadowsocks服务
+## 二、寻找Shadowsocks账号/搭建Shadowsocks服务
 
 很多人想试试Shadowsocks好不好用，那就需要一个账号，但是Shadowsocks的账号都是在VPS上搭建的，没有VPS那就先用着免费的Shadowsocks账号吧！
 
@@ -91,6 +91,7 @@ Linux中使用 路由追踪 测试VPS回程路由（回程路由比去程更影�
 PayPal取消自动循环付款/自动续费教程
 
 PayPal 更换汇率结算系统，把PayPal汇率结算 改为 银行汇率结算
+
 从地理位置上讲，亚洲最适合国内科学上网了。
 
 
@@ -184,19 +185,19 @@ KCPTun 安卓 Shadowsocks客户端 使用教程
 
 但是要注意的是：KcpTun有个缺点，就是实际流量消耗 最少是 你使用量的两倍！如果参数调整有问题，可能会浪费十几倍的流量，而加速幅度也并不会上升多少。
 
-> 作者的解释：
+作者的解释：
 
-> 出现这个情况有几种可能：
+出现这个情况有几种可能：
 
-> ISP 对UDP丢包极高，例如50%
+ISP 对UDP丢包极高，例如50%
 
-> 服务器，客户端本身的带宽较低，可以适当调低sndwnd /rcvwnd
+服务器，客户端本身的带宽较低，可以适当调低sndwnd /rcvwnd
 
-> 可以尝试 -dscp 46参数降低丢包率。
+可以尝试 -dscp 46参数降低丢包率。
 
-> 希望你们注意一下这个问题，可能搞不好就被 IDC 以滥用网络的名义给封VPS了。
+希望你们注意一下这个问题，可能搞不好就被 IDC 以滥用网络的名义给封VPS了。
 
-多的懒得说了，FinalSpeed、NetSpeed、KCPTun这三种工具，抢占宽带、破坏平衡比较严重，所以在使用的时候一些IDC（就是卖你VPS的商家）可能会封你的VPS或账号。
+> 多的懒得说了，FinalSpeed、NetSpeed、KCPTun这三种工具，抢占宽带、破坏平衡比较严重，所以在使用的时候一些IDC（就是卖你VPS的商家）可能会封你的VPS或账号。
 
 TCP-BBR
 
