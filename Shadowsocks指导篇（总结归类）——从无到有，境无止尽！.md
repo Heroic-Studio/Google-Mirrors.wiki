@@ -289,7 +289,7 @@ Linux 提高文件并发数、开启高级算法hybla 以优化Shadowsocks
 
 ## 四、其他需求（非必需）
 
-4.1、Shadowsocks代理其他软件
+### 4.1、Shadowsocks代理其他软件
 
 Shadowsocks使用的是Socks5代理，是通过修改系统代理设置来使用的，而浏览器默认使用系统代理设置，其他的软件一般都不支持，所以一些人想要Shadowsocks变成VPN一样可以让其他软件/游戏走Shadowsocks代理！
 
